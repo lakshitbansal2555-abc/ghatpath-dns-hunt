@@ -1,0 +1,9 @@
+# Malicious registered domains identified in Q3 2026-27 DNS Threat Hunt
+cdn-mirror-sync.example
+ghatpaht-refunds.example
+quickfile-share.example
+invoice-viewer-pro.example
+bzd4oepvbncride.example
+vxecauqwrzert.example
+ijskfrgluefp.example
+cloudsync-backup.example
